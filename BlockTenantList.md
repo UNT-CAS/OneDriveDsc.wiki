@@ -1,5 +1,3 @@
-# BlockTenantList
-
 This setting lets you prevent users from easily uploading files to another organization by specifying a list of blocked tenant IDs.
 [More Info...](https://getadmx.com/?Category=OneDrive&Policy=Microsoft.Policies.OneDriveNGSC::BlockTenantList)
 
