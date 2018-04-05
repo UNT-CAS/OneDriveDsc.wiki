@@ -1,5 +1,3 @@
-# FilesOnDemandEnabled
-
 This setting allows you to explicitly control whether OneDrive [Files On-Demand](https://support.office.com/en-us/article/learn-about-onedrive-files-on-demand-0e6860d3-d9f3-4971-b321-7092438fb38e) is enabled for your tenant.
 [More Info...](https://getadmx.com/?Category=OneDrive&Policy=Microsoft.Policies.OneDriveNGSC::FilesOnDemandEnabled)
 
