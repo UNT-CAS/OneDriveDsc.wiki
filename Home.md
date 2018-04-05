@@ -20,10 +20,10 @@ Can apply ~both~ computer ~and user~ policies with this resource.
 
 # Examples
 
-- [Via Datum YAML](ViaDatumYAML)
-- [Via Powershell](ViaPowershell)
-- [Via Powershell Splatting](ViaPowershellSplatting)
-- [Set AllowTenantList to Absent](SetAllowTenantListToAbsent)
+- [Via Datum YAML](Via-Datum-YAML)
+- [Via Powershell](Via-Powershell)
+- [Via Powershell Splatting](Via-Powershell-Splatting)
+- [Set AllowTenantList to Absent](Set-AllowTenantList-to-Absent)
 
 # Notes
 
