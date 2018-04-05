@@ -1,5 +1,3 @@
-# DehydrateSyncedTeamSites
-
 This policy applies if OneDrive Files On-Demand is enabled.
 This policy enables you to migrate previously downloaded teamsite content to be Online-only.
 [More Info...](https://getadmx.com/?Category=OneDrive&Policy=Microsoft.Policies.OneDriveNGSC::DehydrateSyncedTeamSites)
