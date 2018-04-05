@@ -5,6 +5,8 @@ Can apply ~both~ computer ~and user~ policies with this resource.
 
 # Parameters
 
+## Computer Policies
+
 - [AllowTenantList](AllowTenantList)
 - [BlockTenantList](BlockTenantList)
 - [FilesOnDemandEnabled](FilesOnDemandEnabled)
