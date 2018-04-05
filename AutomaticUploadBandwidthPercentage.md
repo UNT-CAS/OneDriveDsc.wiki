@@ -1,5 +1,3 @@
-# AutomaticUploadBandwidthPercentage
-
 This setting allows you to configure the maximum percentage of the available bandwidth on the computer that OneDrive sync will use to upload.
 (OneDrive only uses this bandwidth when syncing files.)
 The bandwidth available to a computer is constantly changing so a percentage allows sync to respond to both increases and decreases in bandwidth availability while syncing in the background.
