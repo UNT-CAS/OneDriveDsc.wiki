@@ -1,6 +1,6 @@
 This setting allows you to block users from using the fetch feature when they are logged in to OneDrive.exe with their Microsoft account.
 The fetch feature allows your users to go to OneDrive.com, select a Windows computer that's currently online and running the OneDrive Sync Client, and access all their personal files from that computer. By default, users can use the fetch feature.
-[More Info...](https://getadmx.com/?Category=OneDrive&Policy=Microsoft.Policies.OneDriveNGSC::RemoteAccess64)
+[More Info...](https://getadmx.com/?Category=OneDrive&Policy=Microsoft.Policies.OneDriveNGSC::RemoteAccessGPOEnabled_64Bit)
 
 *This setting is for computers running 64-bit versions of Windows.*
 
