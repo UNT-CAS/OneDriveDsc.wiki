@@ -15,5 +15,12 @@ Second, for any long running upload, sync will keep optimizing the upload speed 
 | Setting | Description |
 |--|--|
 | **`10` - `99`** | This will set `Ensure = 'Present'`, and OneDrive will force this setting to be applied. |
-| **`0`** | This will set `Ensure = 'Absent'`, and OneDrive will not have this setting applied. |
+| **`0`** | This will set `Ensure = 'Absent'`, and computers will allow the users to determine how much upload bandwidth they can use. |
 | **Not Set** | This will not be managed. This will not undo previously set settings; you may want to *ensure absent* for that. |
+
+# Examples
+
+- [`AutomaticUploadBandwidthPercentage` set to the minimum value of 10%; enforce enabled to 10%.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AutomaticUploadBandwidthPercentage_10.ps1)
+- [`AutomaticUploadBandwidthPercentage` set to 50%; enforce enabled to 50%.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AutomaticUploadBandwidthPercentage_50.ps1)
+- [`AutomaticUploadBandwidthPercentage` set to the maximum value of 99%; enforce enabled to 99%.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AutomaticUploadBandwidthPercentage_99.ps1)
+- [`AutomaticUploadBandwidthPercentage` set to `0`; allow users to decide.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AutomaticUploadBandwidthPercentage_z0.ps1)
