@@ -20,7 +20,7 @@ Second, for any long running upload, sync will keep optimizing the upload speed 
 
 # Examples
 
-- [`AutomaticUploadBandwidthPercentage` set to the minimum value of 10%; enforce enabled to 10%.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AutomaticUploadBandwidthPercentage_10.ps1)
-- [`AutomaticUploadBandwidthPercentage` set to 50%; enforce enabled to 50%.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AutomaticUploadBandwidthPercentage_50.ps1)
-- [`AutomaticUploadBandwidthPercentage` set to the maximum value of 99%; enforce enabled to 99%.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AutomaticUploadBandwidthPercentage_99.ps1)
+- [`AutomaticUploadBandwidthPercentage` set to the minimum value of 10%; enforce the setting.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AutomaticUploadBandwidthPercentage_10.ps1)
+- [`AutomaticUploadBandwidthPercentage` set to 50%; enforce the setting.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AutomaticUploadBandwidthPercentage_50.ps1)
+- [`AutomaticUploadBandwidthPercentage` set to the maximum value of 99%; enforce the setting.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AutomaticUploadBandwidthPercentage_99.ps1)
 - [`AutomaticUploadBandwidthPercentage` set to `0`; allow users to decide.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AutomaticUploadBandwidthPercentage_z0.ps1)
