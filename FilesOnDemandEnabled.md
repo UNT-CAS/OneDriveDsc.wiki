@@ -13,5 +13,5 @@ This setting allows you to explicitly control whether OneDrive [Files On-Demand]
 
 # Examples
 
-- [`FilesOnDemandEnabled` present; aka enforce enabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/FilesOnDemandEnabled_1Present.ps1)
-- [`FilesOnDemandEnabled` absent; aka enforce disabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/FilesOnDemandEnabled_2Absent.ps1)
+- [`FilesOnDemandEnabled` present; enforce enabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/FilesOnDemandEnabled_1Present.ps1)
+- [`FilesOnDemandEnabled` absent; enforce disabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/FilesOnDemandEnabled_2Absent.ps1)
