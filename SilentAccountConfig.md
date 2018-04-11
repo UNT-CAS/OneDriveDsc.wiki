@@ -13,5 +13,5 @@ This setting allows you to configure OneDrive silently using the primary Windows
 
 # Examples
 
-- [`SilentAccountConfig` present; aka enforce enabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/SilentAccountConfig_1Present.ps1)
-- [`SilentAccountConfig` absent; aka enforce disabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/SilentAccountConfig_2Absent.ps1)
+- [`SilentAccountConfig` present; enforce enabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/SilentAccountConfig_1Present.ps1)
+- [`SilentAccountConfig` absent; enforce disabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/SilentAccountConfig_2Absent.ps1)
