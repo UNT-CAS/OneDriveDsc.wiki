@@ -18,6 +18,10 @@ Can apply ~both~ computer ~and user~ policies with this resource.
 - [SilentAccountConfig](SilentAccountConfig)
 - [DiskSpaceCheckThresholdMB](DiskSpaceCheckThresholdMB)
 
+## User Policies
+
+[User Templates](https://getadmx.com/?Category=OneDrive) haven't been applied yet. It's [on the todo list](https://github.com/UNT-CAS/OneDriveDsc/issues/11).
+
 # Examples
 
 - [Via Datum YAML](Via-Datum-YAML)
