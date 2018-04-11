@@ -16,5 +16,5 @@ The fetch feature allows your users to go to OneDrive.com, select a Windows comp
 
 # Examples
 
-- [`RemoteAccess64` present; aka enforce enabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/RemoteAccess64_1Present.ps1)
-- [`RemoteAccess64` absent; aka enforce disabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/RemoteAccess64_2Absent.ps1)
+- [`RemoteAccess64` present; enforce enabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/RemoteAccess64_1Present.ps1)
+- [`RemoteAccess64` absent; enforce disabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/RemoteAccess64_2Absent.ps1)
