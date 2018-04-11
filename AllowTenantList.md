@@ -14,6 +14,6 @@ This setting lets you prevent users from easily uploading files to other organiz
 # Examples
 
 - [`AllowTenantList` with 1 tenant.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AllowTenantList1_Length_01.ps1)
-- [`AllowTenantList` with 5 tenants.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AllowTenantList1_Length_05.ps1)
-- [`AllowTenantList` with 10 tenants.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AllowTenantList1_Length_10.ps1)
-- [`AllowTenantList` with 0 tenants; force allowing of any tenant.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AllowTenantList1_Length_z0.ps1)
+- [`AllowTenantList` with 5 tenants.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AllowTenantList2_Length_05.ps1)
+- [`AllowTenantList` with 10 tenants.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AllowTenantList3_Length_10.ps1)
+- [`AllowTenantList` with 0 tenants; force allowing of any tenant.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/AllowTenantList4_Length_z0.ps1)
