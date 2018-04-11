@@ -14,5 +14,5 @@ This policy enables you to migrate previously downloaded teamsite content to be 
 
 # Examples
 
-- [`DehydrateSyncedTeamSites` present; aka enforce enabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/DehydrateSyncedTeamSites_1Present.ps1)
-- [`DehydrateSyncedTeamSites` absent; aka enforce disabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/DehydrateSyncedTeamSites_2Absent.ps1)
+- [`DehydrateSyncedTeamSites` present; enforce enabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/DehydrateSyncedTeamSites_1Present.ps1)
+- [`DehydrateSyncedTeamSites` absent; enforce disabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/DehydrateSyncedTeamSites_2Absent.ps1)
