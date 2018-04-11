@@ -13,5 +13,5 @@ Enable this setting to prevent the OneDrive sync client (OneDrive.exe) from gene
 
 # Examples
 
-- [`PreventNetworkTrafficPreUserSignIn` present; aka enforce enabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/PreventNetworkTrafficPreUserSignIn_1Present.ps1)
-- [`PreventNetworkTrafficPreUserSignIn` absent; aka enforce disabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/PreventNetworkTrafficPreUserSignIn_2Absent.ps1)
+- [`PreventNetworkTrafficPreUserSignIn` present; enforce enabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/PreventNetworkTrafficPreUserSignIn_1Present.ps1)
+- [`PreventNetworkTrafficPreUserSignIn` absent; enforce disabled.](https://github.com/UNT-CAS/OneDriveDsc/blob/master/Examples/PreventNetworkTrafficPreUserSignIn_2Absent.ps1)
